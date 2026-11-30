@@ -19,3 +19,12 @@ desktop.ini
 .DS_Store
 ~$*
 *.tmp
+
+# Rhapsody autosave folder and per-machine project list
+Project_auto_rpy/
+Projects.rplx
+
+# Generated: script build output and raw diagram dumps (the PNG exports are kept)
+tools/out/
+report/img*/*_raw
+report/img*/*.emf

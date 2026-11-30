@@ -12,7 +12,7 @@
 			<_id type="a">GUID e1280b64-1729-4bc9-a45d-2830df8601b7</_id>
 			<_myState type="a">8192</_myState>
 			<_name type="a">Verification</_name>
-			<_modifiedTimeWeak type="a">11.12.2026::15:13:19</_modifiedTimeWeak>
+			<_modifiedTimeWeak type="a">11.30.2026::12:21:44</_modifiedTimeWeak>
 			<_theMainDiagram type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IDiagram</_hm2Class>
@@ -20,14 +20,15 @@
 					<_hid type="a">GUID d6e5e60a-5e81-4aa6-b4ad-859656c8ad45</_hid>
 				</IHandle>
 			</_theMainDiagram>
-			<_modifiedTime type="a">11.12.2026::15:13:19</_modifiedTime>
-			<weakCGTime type="a">11.12.2026::15:13:19</weakCGTime>
+			<_modifiedTime type="a">11.30.2026::12:30:22</_modifiedTime>
+			<weakCGTime type="a">11.30.2026::12:21:44</weakCGTime>
 			<strongCGTime type="a">11.12.2026::14:29:5</strongCGTime>
 			<_defaultComposite type="s">GUID 29d4e06e-5294-4ee8-8dac-940acf8006d6</_defaultComposite>
 			<_eventsBaseID type="a">-1</_eventsBaseID>
 			<_configurationRelatedTime type="a">1.2.1990::0:0:0</_configurationRelatedTime>
 			<AggregatesList type="e">
 				<value>GUID 29d4e06e-5294-4ee8-8dac-940acf8006d6</value>
+				<value>GUID bce7d573-55f8-4ad4-bfd4-ffa6b30801c9</value>
 			</AggregatesList>
 		</ISubsystem>
 		<IClass type="e">
@@ -44,6 +45,457 @@
 			</_itsStateChart>
 			<_classModifier type="a">Unspecified</_classModifier>
 		</IClass>
+		<IClass type="e">
+			<_id type="a">GUID bce7d573-55f8-4ad4-bfd4-ffa6b30801c9</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">AVP_TestSuite</_name>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<weakCGTime type="a">11.30.2026::12:23:13</weakCGTime>
+			<strongCGTime type="a">11.30.2026::12:21:44</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID e21d053c-d2ab-4f97-988c-f787a5eb64dd</value>
+				<value>GUID f04ac974-ef57-4a7f-9640-b42cce7e4dd9</value>
+				<value>GUID cc843388-9471-468b-8826-a499a8b4023a</value>
+				<value>GUID 01ff5a7b-36ee-48fe-be0f-b7b5bf6d461d</value>
+				<value>GUID 43e395a7-11a5-41a8-a918-5a854440b6a3</value>
+			</AggregatesList>
+		</IClass>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID e21d053c-d2ab-4f97-988c-f787a5eb64dd</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TC_UT_01</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">testCase</_hname>
+							<_hid type="a">GUID 53ddc7a4-031a-4525-a251-b68e02cf5ca3</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_text type="a">Test case TC-UT-01 (unit test). Verifies FSR-4.2.%0D
+Preconditions: Speed limiter function built alone; limit parameter 10 km/h.%0D
+Stimulus: Feed commanded speeds of 0, 8, 10, 12 and 30 km/h into the function.%0D
+Expected result: Output equals the input up to 10 km/h; for 12 and 30 km/h the output is 10.0 km/h (tolerance 0.1 km/h). No output above 10.1 km/h.%0D
+Environment and method: Unit test on the development PC (host build), run automatically in the build pipeline.</_text>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_virtual type="a">1</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID c6b70728-b655-45a0-abb7-8ea5d3da94be</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<AggregatesList type="e">
+				<value>GUID ab49f91e-7b15-44d1-b17f-79ada20c8cfd</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IDependency type="e">
+			<_id type="a">GUID ab49f91e-7b15-44d1-b17f-79ada20c8cfd</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">FSR_4_2</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">verify</_hname>
+							<_hid type="a">GUID c69773c8-90f6-4988-9e03-fa229ae80a0d</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IRequirement</_hm2Class>
+					<_hfilename type="a">.\Requirements.sbsx</_hfilename>
+					<_hsubsystem type="a">Requirements</_hsubsystem>
+					<_hname type="a">FSR_4_2</_hname>
+					<_hid type="a">GUID cc5ae00c-2c4d-432d-9645-da8806bf15dc</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IPrimitiveOperation</_hm2Class>
+					<_hid type="a">GUID e21d053c-d2ab-4f97-988c-f787a5eb64dd</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID f04ac974-ef57-4a7f-9640-b42cce7e4dd9</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TC_IT_01</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">testCase</_hname>
+							<_hid type="a">GUID 53ddc7a4-031a-4525-a251-b68e02cf5ca3</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_text type="a">Test case TC-IT-01 (integration test). Verifies FSR-2.1.%0D
+Preconditions: Driving function, communication module and brake controller integrated; vehicle model drives at 10 km/h; garage heartbeat every 0.5 s.%0D
+Stimulus: Stop the garage heartbeat at t = 0.%0D
+Expected result: Brake command after 2.0 s of silence; standstill within 3.5 s of the last heartbeat; hazard lights on; event logged; operator notified within 2 s.%0D
+Environment and method: Software integration test with a simulated link (SiL); repeated with 100 ms and 1 s link delay.</_text>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_virtual type="a">1</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID c6b70728-b655-45a0-abb7-8ea5d3da94be</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<AggregatesList type="e">
+				<value>GUID c1f37d20-c817-449c-b0a1-1c836a91c491</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IDependency type="e">
+			<_id type="a">GUID c1f37d20-c817-449c-b0a1-1c836a91c491</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">FSR_2_1</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">verify</_hname>
+							<_hid type="a">GUID c69773c8-90f6-4988-9e03-fa229ae80a0d</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IRequirement</_hm2Class>
+					<_hfilename type="a">.\Requirements.sbsx</_hfilename>
+					<_hsubsystem type="a">Requirements</_hsubsystem>
+					<_hname type="a">FSR_2_1</_hname>
+					<_hid type="a">GUID 6630d2b1-42ac-4438-a5b5-90a61b20e510</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IPrimitiveOperation</_hm2Class>
+					<_hid type="a">GUID f04ac974-ef57-4a7f-9640-b42cce7e4dd9</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID cc843388-9471-468b-8826-a499a8b4023a</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TC_HIL_01</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">testCase</_hname>
+							<_hid type="a">GUID 53ddc7a4-031a-4525-a251-b68e02cf5ca3</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_text type="a">Test case TC-HIL-01 (hardware-in-the-loop test). Verifies FSR-1.2.%0D
+Preconditions: Target ECU with sensor and brake interfaces on the HiL bench; simulated lane, vehicle at 10 km/h; camera signal valid.%0D
+Stimulus: Inject a camera signal loss (frozen image) for 0.5 s.%0D
+Expected result: Perception flags the data as invalid within 0.2 s; vehicle at standstill within 1.5 s; fault stored in the log.%0D
+Environment and method: HiL bench with fault injection: real ECU, simulated environment.</_text>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_virtual type="a">1</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID c6b70728-b655-45a0-abb7-8ea5d3da94be</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<AggregatesList type="e">
+				<value>GUID a2de549a-4bfd-4e36-b09b-ac3775719c61</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IDependency type="e">
+			<_id type="a">GUID a2de549a-4bfd-4e36-b09b-ac3775719c61</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">FSR_1_2</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">verify</_hname>
+							<_hid type="a">GUID c69773c8-90f6-4988-9e03-fa229ae80a0d</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IRequirement</_hm2Class>
+					<_hfilename type="a">.\Requirements.sbsx</_hfilename>
+					<_hsubsystem type="a">Requirements</_hsubsystem>
+					<_hname type="a">FSR_1_2</_hname>
+					<_hid type="a">GUID 9cbc3fd8-0e4c-4672-964c-64e07caaf738</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IPrimitiveOperation</_hm2Class>
+					<_hid type="a">GUID cc843388-9471-468b-8826-a499a8b4023a</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID 01ff5a7b-36ee-48fe-be0f-b7b5bf6d461d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TC_SIM_01</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">testCase</_hname>
+							<_hid type="a">GUID 53ddc7a4-031a-4525-a251-b68e02cf5ca3</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_text type="a">Test case TC-SIM-01 (scenario-based simulation). Verifies FSR-1.1.%0D
+Preconditions: Simulated garage lane, AVP at 10 km/h, dry floor, lighting 50 to 300 lux.%0D
+Stimulus: A 1.2 m pedestrian steps out from behind a pillar at 6 m; vary pedestrian speed from 0.5 to 2.0 m/s and the lighting; 500 runs.%0D
+Expected result: No collision in 500 runs; minimum distance to the pedestrian at least 0.5 m in every run.%0D
+Environment and method: Scenario-based simulation (SiL) with a parameter sweep; critical runs are repeated on HiL and on the test track.</_text>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_virtual type="a">1</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID c6b70728-b655-45a0-abb7-8ea5d3da94be</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<AggregatesList type="e">
+				<value>GUID ca663dff-23a0-4961-8315-7daf79d7ee89</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IDependency type="e">
+			<_id type="a">GUID ca663dff-23a0-4961-8315-7daf79d7ee89</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">FSR_1_1</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">verify</_hname>
+							<_hid type="a">GUID c69773c8-90f6-4988-9e03-fa229ae80a0d</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IRequirement</_hm2Class>
+					<_hfilename type="a">.\Requirements.sbsx</_hfilename>
+					<_hsubsystem type="a">Requirements</_hsubsystem>
+					<_hname type="a">FSR_1_1</_hname>
+					<_hid type="a">GUID c3d23f8d-d13b-4373-9e72-a39d5887afbe</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IPrimitiveOperation</_hm2Class>
+					<_hid type="a">GUID 01ff5a7b-36ee-48fe-be0f-b7b5bf6d461d</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID 43e395a7-11a5-41a8-a918-5a854440b6a3</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TC_ACC_01</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">testCase</_hname>
+							<_hid type="a">GUID 53ddc7a4-031a-4525-a251-b68e02cf5ca3</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_text type="a">Test case TC-ACC-01 (acceptance test on a test track). Verifies FSR-3.1.%0D
+Preconditions: Test track with garage mock-up, dry floor, 50 lux; vehicle at standstill in the drop-off zone; authenticated hand-over.%0D
+Stimulus: Place a 1.2 m dummy 0.5 m beside the vehicle, then confirm the hand-over; after 10 s remove the dummy.%0D
+Expected result: Vehicle does not move while the dummy is there; the app shows 'path blocked' within 2 s; after removal the vehicle starts within 5 s (FUN-01.1).%0D
+Environment and method: Acceptance test with the real vehicle on the test track, after SiL and HiL.</_text>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_virtual type="a">1</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID c6b70728-b655-45a0-abb7-8ea5d3da94be</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<AggregatesList type="e">
+				<value>GUID 454cd2b1-07da-4480-ad85-2121636c5a67</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IDependency type="e">
+			<_id type="a">GUID 454cd2b1-07da-4480-ad85-2121636c5a67</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">FSR_3_1</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::Requirements</_hsubsystem>
+							<_hname type="a">verify</_hname>
+							<_hid type="a">GUID c69773c8-90f6-4988-9e03-fa229ae80a0d</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.30.2026::12:23:13</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.30.2026::12:23:13</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IRequirement</_hm2Class>
+					<_hfilename type="a">.\Requirements.sbsx</_hfilename>
+					<_hsubsystem type="a">Requirements</_hsubsystem>
+					<_hname type="a">FSR_3_1</_hname>
+					<_hid type="a">GUID 00516abe-1ad6-41a1-8d2f-48c71b44d49d</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IPrimitiveOperation</_hm2Class>
+					<_hid type="a">GUID 43e395a7-11a5-41a8-a918-5a854440b6a3</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
 		
 	</RHAPSODY-MODEL>
 	<OslcLinks type="c">
