@@ -2,7 +2,7 @@
 # ASCII-only source: special characters use {tokens} (see Esc in report_helpers.ps1).
 $ErrorActionPreference = 'Stop'
 . "$PSScriptRoot\report_helpers.ps1"
-$out = Join-Path $root 'AVP_M3_Progress_Report.docx'
+$out = Join-Path $root 'AVP_M3_Progress_Report_generated.docx'   # never the file you edit in Word
 $img = Join-Path $root 'img_m3'
 
 # figures that exist
@@ -106,7 +106,13 @@ Add (Tbl @(1700, 1100, 2700, 2700, 3500, 2978) @('Test case', '{LQ}verify{RQ}', 
 # ---------------------------------------------------------------- 5 activity diagram
 Add (P '5. Activity diagram: Park vehicle' 'Heading1')
 Add (Figure 'activity' 'Figure 2: activity diagram for the use case Park vehicle with partitions Driver, AVP system and Garage infrastructure. Insert the export from Rhapsody here.' 6.4)
-Add (P 'Figure 2 {-} Activity diagram for Park_Vehicle with partitions for the Driver, the AVP system and the Garage infrastructure.' 'Caption')
+Add (P 'Figure 2 {-} Activity diagram for Park_Vehicle. The three partitions (Driver, AVP system, Garage infrastructure) are defined in the model; the table below lists which actions belong to which partition.' 'Caption')
+$part = @(
+  @('Driver', 'Confirm hand-over in the app'),
+  @('AVP system', 'Authenticate start command; check that nobody is within 1 m of the vehicle; reject command; do not start and notify driver; drive to the space and report position; brake to standstill and wait until the path is clear; go to standstill with hazard lights on, notify operator and driver, abort mission; park within 0.10 m and hold the vehicle; notify driver that the vehicle is parked'),
+  @('Garage infrastructure', 'Assign a free space in the AVP zone; mark the space as occupied')
+)
+Add (Tbl @(3000, 11678) @('Partition', 'Actions') $part)
 $act = @(
   @('Normal flow', 'The driver confirms the hand-over; AVP authenticates the command and checks that nobody is close to the car; the garage assigns a space; AVP drives there and reports its position; it parks, holds the vehicle; the garage marks the space as occupied and the driver is notified.'),
   @('Alternative 1: not authenticated', 'The start command is rejected, the vehicle does not move and the driver is notified (FSR-3.2).'),

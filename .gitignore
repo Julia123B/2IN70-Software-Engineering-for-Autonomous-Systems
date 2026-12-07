@@ -28,3 +28,6 @@ Projects.rplx
 tools/out/
 report/img*/*_raw
 report/img*/*.emf
+
+# Per-machine Rhapsody project lists
+Projects*.rplx

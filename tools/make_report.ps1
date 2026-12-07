@@ -4,7 +4,7 @@ Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $root = 'C:\Users\rajop\Documents\AVP_project\report'
-$out  = Join-Path $root 'AVP_M2_Progress_Report.docx'
+$out  = Join-Path $root 'AVP_M2_Progress_Report_generated.docx'
 $img  = Join-Path $root 'img'
 
 function Esc([string]$s) {
